@@ -1,0 +1,132 @@
+{
+  "docks": [
+    {
+      "id": "D1",
+      "limit": 76
+    },
+    {
+      "id": "D2",
+      "limit": 58
+    }
+  ],
+  "displays": [
+    {
+      "id": "L",
+      "edid": "left.edid",
+      "physical": "folio-left"
+    },
+    {
+      "id": "R",
+      "edid": "right.edid",
+      "physical": "folio-right"
+    }
+  ],
+  "modeCost": [
+    {
+      "mode": "1080p60",
+      "cost": 26
+    },
+    {
+      "mode": "1440p60",
+      "cost": 38
+    },
+    {
+      "mode": "1440p30",
+      "cost": 28
+    }
+  ],
+  "events": [
+    {
+      "dock": "D1",
+      "boot": "r9",
+      "at": 44,
+      "port": 1,
+      "physical": "folio-left",
+      "kind": "shown",
+      "mode": "1440p60"
+    },
+    {
+      "dock": "D2",
+      "boot": "b4",
+      "at": 170,
+      "port": 2,
+      "kind": "connected"
+    },
+    {
+      "dock": "D1",
+      "boot": "r9",
+      "at": 173,
+      "port": 1,
+      "edid": "left.edid",
+      "kind": "reported"
+    },
+    {
+      "dock": "D2",
+      "boot": "b4",
+      "at": 217,
+      "port": 2,
+      "kind": "shown",
+      "cue": "right-grid"
+    }
+  ],
+  "cues": [
+    {
+      "code": "right-grid",
+      "physical": "folio-right"
+    },
+    {
+      "code": "left-grid",
+      "physical": "folio-left"
+    }
+  ],
+  "layout": [
+    {
+      "physical": "folio-left",
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "rotation": 0
+    },
+    {
+      "physical": "folio-right",
+      "rect": [
+        1920,
+        0,
+        1080,
+        1920
+      ],
+      "scale": 1.25,
+      "rotation": 90
+    }
+  ],
+  "tablet": {
+    "range": [
+      0,
+      32767
+    ],
+    "readyAt": 71
+  },
+  "activity": [
+    {
+      "stroke": "A4",
+      "boot": "tb4",
+      "seq": 2,
+      "touchedAt": 154,
+      "phase": "move",
+      "raw": [
+        12180,
+        7110
+      ]
+    },
+    {
+      "share": "W5",
+      "physical": "folio-left",
+      "from": 55,
+      "until": 278
+    }
+  ]
+}
