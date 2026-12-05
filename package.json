@@ -7,8 +7,10 @@
     "node": ">=22.14.0 <23"
   },
   "scripts": {
-    "build": "node --check scripts/inspect.mjs",
+    "build": "node --check scripts/inspect.mjs && node --check scripts/bench.mjs && node --check src/bench.mjs && node --check src/edid.mjs && node --check src/catalog.mjs && node --check src/geometry.mjs && node --check src/clock.mjs && node --check src/view.mjs",
     "inspect": "node scripts/inspect.mjs",
+    "bench": "node scripts/bench.mjs",
+    "scenario": "node scripts/bench.mjs --scenario data/switch-scenario.json",
     "test": "node --test"
   }
 }

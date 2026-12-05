@@ -1,0 +1,34 @@
+{
+  "title": "旧坞 D1 到新坞 D2 的真实切换：重复标识屏、带宽不足、活动笔与持续共享",
+  "notes": "seed 后台架时刻 t=217；以下时刻严格递增。connect 的 reported/shown 由链路延迟自动安排。",
+  "steps": [
+    { "do": "tick", "ms": 40 },
+    {
+      "do": "layout",
+      "rows": [
+        { "physical": "folio-left", "rect": [0, 0, 1920, 1080], "scale": 1, "rotation": 0, "requestedMode": "1440p60" },
+        { "physical": "folio-right", "rect": [1920, 0, 1080, 1920], "scale": 1.25, "rotation": 90, "requestedMode": "1440p60" }
+      ]
+    },
+    { "do": "tablet-area", "physical": "folio-right" },
+    { "do": "tap", "stroke": "A4", "phase": "move", "raw": [12180, 7110], "boot": "tb4" },
+    { "do": "switch-dock", "dock": "D2", "at": 280 },
+    { "do": "connect", "dock": "D2", "port": 1, "display": "L", "at": 282 },
+    { "do": "connect", "dock": "D2", "port": 2, "display": "R", "at": 284 },
+    { "do": "tick", "ms": 40 },
+    { "do": "tap", "stroke": "A4", "phase": "move", "raw": [13000, 7000], "boot": "tb4" },
+    {
+      "do": "layout",
+      "rows": [
+        { "physical": "folio-left", "rect": [0, 0, 1920, 1080], "scale": 1, "rotation": 0, "requestedMode": "1440p60" },
+        { "physical": "folio-right", "rect": [1920, 0, 1080, 1920], "scale": 1.25, "rotation": 90, "requestedMode": "1440p60" }
+      ]
+    },
+    { "do": "cue", "cue": "left-grid", "mode": "1080p60", "at": 340 },
+    { "do": "tap", "stroke": "A4", "phase": "move", "raw": [13000, 7000], "boot": "tb4" },
+    { "do": "cue", "cue": "right-grid", "mode": "1440p30", "at": 360 },
+    { "do": "tap", "stroke": "A4", "phase": "move", "raw": [12180, 7110], "boot": "tb4" },
+    { "do": "tap", "stroke": "A4", "phase": "up", "raw": [12180, 7110], "boot": "tb4" },
+    { "do": "tick", "ms": 30 }
+  ]
+}

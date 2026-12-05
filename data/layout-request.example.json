@@ -1,0 +1,21 @@
+{
+  "title": "新布局请求示例：左屏扩展、右屏旋转，并尝试双 1440p60",
+  "rows": [
+    {
+      "physical": "folio-left",
+      "rect": [0, 0, 1920, 1080],
+      "scale": 1,
+      "rotation": 0,
+      "role": "extend",
+      "requestedMode": "1440p60"
+    },
+    {
+      "physical": "folio-right",
+      "rect": [1920, 0, 1080, 1920],
+      "scale": 1.25,
+      "rotation": 90,
+      "role": "extend",
+      "requestedMode": "1440p60"
+    }
+  ]
+}
